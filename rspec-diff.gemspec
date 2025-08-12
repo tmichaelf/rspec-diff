@@ -10,7 +10,7 @@ Gem::Specification.new do |s|
 
   s.summary               = "Run only changed RSpec files and copy formatted output"
   s.description           = "Detects changed files via git, maps to related specs, runs them, and copies GitHub-formatted output to the clipboard."
-  s.homepage              = "https://example.com/rspec-diff"
+  s.homepage              = "https://github.com/tmichaelf/rspec-diff"
   s.license               = "MIT"
 
   s.files                 = Dir["lib/**/*", "exe/*", "README.md", "LICENSE*"].sort
